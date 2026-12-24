@@ -1,6 +1,6 @@
 Revision history for Alien-FAISS
 
-{{$NEXT}}
+0.016  2026-12-24
     - ci: enable workflow_dispatch and guard fork irc-notify
     - chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)
     - chore: stop tracking build artifacts in git
